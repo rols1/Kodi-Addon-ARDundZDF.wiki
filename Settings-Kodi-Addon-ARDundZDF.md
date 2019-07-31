@@ -8,8 +8,12 @@ die Option ist unabhängig von den Kodi-Einstellungen in System/Logging. Es gibt
 Das Logging erfolgt in der [Logdatei von Kodi](https://www.kodinerds.net/index.php/Thread/56379-Wie-aktiviere-ich-Debug-Logging-Wo-finde-ich-das-Kodi-log-Wie-lade-ich-die-Datei/) in dieser Form _"NOTICE: ARDundZDF --> PLUGIN_URL: plugin://plugin.video.ardundzdf/"_<br>
 
 **2. neues Update beim Start des Plugins anzeigen**
+Vorabinfo: das Updatemodul des Addons ist unabhängig vom Updatemechanismus in Kodi.<br>
+Ist die Option eingeschaltet, fragt das Addon beim Start beim Addon-Repository auf Github die Version des letzten **Release** ab. Ist die Version neuer als die eigene, schlägt das Addon vor: **Update vorhanden - jetzt installieren**. Entscheidet man sich nicht für den möglichen Abbtuch sondern für das Update, wird das neue Addon von Github als ZIP-Datei geladen und damit das vorhandene Addon überschrieben. Die im Setting vorgenommenen Einstellungen bleiben dabei erhalten.<br>
+Ist die Option ausgeschaltet, kann trotzdem jederzeit über den Button Addon-Update im Hauptmenü nach neuen Updates gesucht werden.<br> 
 
 **3. Classic-Version der ARD Mediathek verwenden**
+Diese Option schaltet zwischen den beiden Versionen der ARD-Mediathek um. Falls künftig die Classic-Version von der ARD eingestellt wird, entfällt die Option und der relevante Programmcode entfernt. <br>
 
 **4. Mobile Version der ZDF Mediathek verwenden**
 
