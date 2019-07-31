@@ -16,8 +16,10 @@ Ist die Option ausgeschaltet, kann trotzdem jederzeit über den Button Addon-Upd
 Diese Option schaltet zwischen den beiden Versionen der ARD-Mediathek um. Falls künftig die Classic-Version von der ARD eingestellt wird, entfällt die Option und der relevante Programmcode entfernt. <br>
 
 **4. Mobile Version der ZDF Mediathek verwenden**<br>
+Diese Option lädt statt der kompletten ZDF-Mediathek eine kompakte Version. Sie war ursprünglich als Backup gedacht, da das Addon bei ihr andere Quellen verwendet. Sie eignet sich aber auch gut für leistungsschwächere Hardware, denn die kleineren xml-Dateien kann das Addon wesentlich schneller auswerten als die umfangreichen Webseiten der großen Schwester.  
 
 **5. 3Sat Mediathek verwenden**<br>
+
 
 **6. EPG-Daten für TV-Live-Sender zeigen - dauert etwas länger**<br>
 
