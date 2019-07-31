@@ -4,7 +4,8 @@
 </p>
 
 **1. Debug: Plugin-Logging einschalten**
-
+die Option ist unabhängig von den Kodi-Einstellungen in System/Logging. Es gibt keine Debug-Level - das Addon dokumentiert sehr ausführlich die verwendeten Funktionen, Funktionsparameter und Fehlermeldungen.<br>
+Das Logging erfolgt in der [Logdatei von Kodi](https://www.kodinerds.net/index.php/Thread/56379-Wie-aktiviere-ich-Debug-Logging-Wo-finde-ich-das-Kodi-log-Wie-lade-ich-die-Datei/) in dieser Form "NOTICE: ARDundZDF --> PLUGIN_URL: plugin://plugin.video.ardundzdf/"
 **2. neues Update beim Start des Plugins anzeigen**
 
 **3. Classic-Version der ARD Mediathek verwenden**
