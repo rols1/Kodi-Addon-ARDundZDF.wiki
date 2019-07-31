@@ -5,9 +5,9 @@
 
 **1. Debug: Plugin-Logging einschalten**
 
-2. neues Update beim Start des Plugins anzeigen
+**2. neues Update beim Start des Plugins anzeigen**
 
-3. Classic-Version der ARD Mediathek verwenden
+**3. Classic-Version der ARD Mediathek verwenden**
 
 4. Mobile Version der ZDF Mediathek verwenden
 
