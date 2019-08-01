@@ -12,7 +12,8 @@ Diese Option schaltet zwischen "Podcasts Classic" und der neuen Audiothek um. Di
 
 **3. Pfad zur Podcast-Favoritenliste (ohne Pfad: Ressourcenverzeichnis)**<br>
 Hier kann der Pfad zu einer alternativen Liste eingegeben werden. Das Addon bringt die Beispieldatei podcast-favorits.txt im Verzeichnis resources bereits mit.<br>
-Das Addon ermöglicht über diese Liste, auf häufig genutzte Audio-Sendungen zuzugreifen. Der wesentliche Unterschied zu den Audiofunktionen in "Podcasts Classic" und der neuen Audiothek ist die Möglichkeit des Sammeldownloads. Beim Sammeldownload werden alle Audiodateien der gezeigten Liste herunter geladen. <br> 
+Das Addon ermöglicht über diese Liste, auf häufig genutzte Audio-Sendungen zuzugreifen. Der wesentliche Unterschied zu den Audiofunktionen in "Podcasts Classic" und der neuen Audiothek ist die Möglichkeit des Sammeldownloads. Beim Sammeldownload werden alle Audiodateien der gezeigten Liste herunter geladen. <br>
+Das einfache Format ist im Kopf der Liste beschrieben (Titel | HTTP-Link zur Sendung).<br>
 
 **4. Info: die ARD Audiothek enthält die Podcast-Favoriten**<br>
 Die Podcast-Favoriten befanden sich in Vorgänger-Versionen des Addons im Menü "Podcasts Classic". Sie wurden wegen der bevorstehenden Abschaltung in die neue ARD Audiothek verschoben. Darauf weist diese Info hin. <br>
