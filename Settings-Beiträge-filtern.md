@@ -8,8 +8,8 @@ Videos mit *Hörfassungen\* im Titel werden in den Listen unterdrückt. <br>
 
 **2. Titel enthält *Audiodeskription\***<br>
 
-**Hinweis**: alle Filter wirken nicht in 
-* Bildgalerien
-* Modul ZDFmobile
-* Modul Podcasts (einschl. ARD Audiothek)
+**Hinweis**: alle Filter wirken nicht 
+* in Bildgalerien
+* im Modul ZDFmobile
+* im Modul Podcasts (einschl. ARD Audiothek)
 <br> 
